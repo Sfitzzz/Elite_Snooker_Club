@@ -1,8 +1,8 @@
 /* Fill these in: every customer's phone uses them. Keep the quotes, remove the [brackets]. */
-const DEFAULT_SUPABASE_URL='[YOUR_SUPABASE_URL]';
-const DEFAULT_SUPABASE_KEY='[YOUR_SUPABASE_ANON_KEY]';
-const DEFAULT_UPI_ID='[YOUR_UPI_ID]';
-const DEFAULT_CLUB_NAME='[YOUR_CLUB_NAME]';
+const DEFAULT_SUPABASE_URL='https://rbrtmeaheghiauquitox.supabase.co';
+const DEFAULT_SUPABASE_KEY='sb_publishable_joiuywvRRLCiAYAr0i2gzw_Ayil_giz';
+const DEFAULT_UPI_ID='6260203958@pthdfc';
+const DEFAULT_CLUB_NAME='Elite Snooker Corner';
 const filled=v=>v.startsWith('[')?'':v;
 const KEY='snooker-v1', $=s=>document.querySelector(s), uid=()=>crypto.randomUUID(), now=()=>new Date().toISOString();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
