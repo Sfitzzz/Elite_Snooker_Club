@@ -1,5 +1,5 @@
 /* Fill these in: customers' phones need them */
-const SUPABASE_URL='', SUPABASE_KEY='';
+const SUPABASE_URL='https://rbrtmeaheghiauquitox.supabase.co', SUPABASE_KEY='sb_publishable_joiuywvRRLCiAYAr0i2gzw_Ayil_giz';
 const KEY='snooker-v1', $=s=>document.querySelector(s), uid=()=>crypto.randomUUID(), now=()=>new Date().toISOString();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const rs=n=>'₹'+Math.round(n).toLocaleString('en-IN');
